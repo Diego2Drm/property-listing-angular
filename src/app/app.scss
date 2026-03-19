@@ -1,0 +1,57 @@
+@use '../styles/varibles' as *;
+
+.container__hero {
+  width: 100%;
+  position: relative;
+}
+
+.container__hero-img-mobile {
+  width: 100%;
+}
+
+.container_hero-info {
+  position: absolute;
+  top: 12rem;
+  left: 3rem;
+  color: $background;
+  font-weight: bold;
+  font-size: 4rem;
+  text-shadow: 0 0 1.5rem #fff;
+  width: 25rem;
+  line-height: 3.5rem;
+
+  span {
+    font-size: 2rem;
+    font-style: italic;
+    line-height: .5rem;
+  }
+}
+
+.container_btns {
+  position: absolute;
+  bottom: 0rem;
+  left: 50%;
+  transform: translate(-50%, 50%);
+  background: #2c2c2c;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  width: 90%;
+  padding: 3rem 2rem;
+  border-radius: 2rem;
+  box-shadow: 0 0 1.5rem $cta inset;
+  list-style: none;
+}
+
+.container_btns .btn {
+  padding: 1rem;
+  border-radius: 1rem;
+  background: none;
+  color: $text-primary;
+  border: none;
+}
+
+.container_btns .btn-active {
+  background: $cta;
+}
