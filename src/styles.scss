@@ -1,1 +1,19 @@
 /* You can add global styles to this file, and also import other style files */
+@use './styles/varibles' as *;
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  font-size: 62.5%;
+  background: $background;
+}
+
+h1 {
+  color: $text-primary;
+  font-family: 'Gill Sans', 'Gill Sans MT', "Calibri";
+  font-size: 4rem;
+}
