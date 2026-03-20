@@ -54,27 +54,45 @@ section {
   font-size: 1.2rem;
 }
 
-.card__content-line{
+.card__content-info-capacity {
+  display: flex;
+  gap: .4rem;
+}
+
+.card__content-info-bedroom,
+.card__content-info-user,
+.card__content-info-location {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+
+  img {
+    width: 1.5rem;
+  }
+}
+
+.card__content-line {
   width: 100%;
   height: .2rem;
   background: gray;
 }
 
-.card__content-moreInfo{
+.card__content-moreInfo {
   margin-block: 1rem;
   display: flex;
   color: $text-primary;
   justify-content: space-between;
 
-  .card__content-moreInfo-price{
+  .card__content-moreInfo-price {
     font-size: 1.8rem;
-    span{
+
+    span {
       font-size: 1.4rem;
       color: $text-secondary
     }
   }
 
-  .card__content-moreInfo-rating{
+  .card__content-moreInfo-rating {
     font-size: 1.2rem;
   }
 }

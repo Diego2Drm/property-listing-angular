@@ -14,11 +14,19 @@
 
     <div class="card__content-info">
       <p class="card__content-info-capacity">
-        <span>🏡 {{property()?.capacity?.bedroom}} bedroom</span> <span>🧑‍💼 {{property()?.capacity?.people}}
-          guests</span>
+        <span class="card__content-info-bedroom">
+          <img src="/icons/house.svg" alt="icon-house">
+          {{property()?.capacity?.bedroom}} bedroom
+        </span>
+        <span class="card__content-info-user">
+          <img src="/icons/user.svg" alt="icon-users">
+          {{property()?.capacity?.people}}
+          guests
+        </span>
       </p>
+      
       <p class="card__content-info-location">
-        🗺️
+        <img src="/icons/map-pin.svg" alt="icon-location">
         {{property()?.location}}
       </p>
     </div>
