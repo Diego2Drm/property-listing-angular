@@ -25,7 +25,6 @@
 .card__content figure {
   img {
     width: 100%;
-    height: 20rem;
   }
 }
 
@@ -35,7 +34,7 @@ section {
 
 .card__content-title {
   font-size: 2rem;
-  color: $accent-forest;
+  color: $text-primary;
   font-weight: bold;
 }
 

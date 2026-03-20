@@ -1,25 +1,25 @@
 <article class="card__content">
   <figure>
-    <img src="https://placehold.co/50x50/png" alt="img-example">
+    <img [src]="property()?.image" [alt]="property()?.title">
   </figure>
 
   <section>
     <h2 class="card__content-title">
-      Nordic Retreat with Stunning Views
+      {{property()?.title}}
     </h2>
 
     <p class="card__content-description">
-      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sequi necessitatibus natus, rem sed non dolore possimus
-      corporis accusamus molestias quae sapiente ullam ex reiciendis reprehenderit ad! Possimus harum dolorum impedit?
+      {{property()?.description}}
     </p>
 
     <div class="card__content-info">
       <p class="card__content-info-capacity">
-        <span>🏡 2 bedroom</span> <span>🧑‍💼 3 guests</span>
+        <span>🏡 {{property()?.capacity?.bedroom}} bedroom</span> <span>🧑‍💼 {{property()?.capacity?.people}}
+          guests</span>
       </p>
       <p class="card__content-info-location">
         🗺️
-        location
+        {{property()?.location}}
       </p>
     </div>
 
@@ -27,10 +27,10 @@
 
     <div class="card__content-moreInfo">
       <p class="card__content-moreInfo-price">
-        $250<span>/night</span>
+        ${{property()?.price}}<span>/night</span>
       </p>
       <p class="card__content-moreInfo-rating">
-        ⭐ 4.9
+        ⭐ {{property()?.rating}}
       </p>
     </div>
   </section>

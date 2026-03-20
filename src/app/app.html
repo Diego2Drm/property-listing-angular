@@ -18,7 +18,8 @@
   </section>
 
   <section class="container__card">
-    <app-card-component></app-card-component>
-    <app-card-component></app-card-component>
+    @for (property of propertyList(); track property.id) {
+    <app-card-component [property]="property"></app-card-component>
+    }
   </section>
 </main>

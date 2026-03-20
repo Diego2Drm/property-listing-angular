@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
+import { Property } from '../../interfaces/property';
 
 @Component({
   selector: 'app-card-component',
@@ -7,5 +8,5 @@ import { Component } from '@angular/core';
   styleUrl: './card-component.scss',
 })
 export class CardComponent {
-
+  property = input<Property>();
 }
