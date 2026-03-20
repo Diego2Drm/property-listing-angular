@@ -55,3 +55,13 @@
 .container_btns .btn-active {
   background: $cta;
 }
+
+.container__card{
+  margin-block-start: 10rem;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  justify-items: center;
+  gap: 2rem;
+  width: 80%;
+}

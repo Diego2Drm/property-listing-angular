@@ -1,8 +1,10 @@
 import { Component, signal } from '@angular/core';
+import { CardComponent } from './components/card-component/card-component';
 
 @Component({
   selector: 'app-root',
-  imports: [],
+  standalone: true,
+  imports: [CardComponent],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
