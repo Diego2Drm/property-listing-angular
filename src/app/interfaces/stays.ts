@@ -1,2 +1,2 @@
-export type Stays = "All Stays" | "Norway" | "Finland" | "Swenden" | "Switzerland"
+export type Stays = "All Stays" | "Norway" | "Finland" | "Sweden" | "Switzerland"
 

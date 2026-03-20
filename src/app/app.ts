@@ -62,13 +62,13 @@ export class App {
     })
   }
 
-  getFilterBySwenden() {
-    this.activeFilter.set('Swenden');
+  getFilterBySweden() {
+    this.activeFilter.set('Sweden');
     this.propertyService.getPropertyList().subscribe({
       next: data => {
-        const Swenden = data.filter(property => property.location === "Swenden")
+        const Sweden = data.filter(property => property.location === "Sweden")
 
-        this.propertyList.set(Swenden)
+        this.propertyList.set(Sweden)
       },
       error: err => {
         console.error(err);

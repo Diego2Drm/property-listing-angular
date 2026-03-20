@@ -2,6 +2,7 @@
   <section class="container__hero">
     <figure class="container__hero-figure">
       <img src="/hero-mobile.png" alt="hero-mobile-logo" class="container__hero-img-mobile">
+      <img src="/hero.png" alt="hero-mobile-logo" class="container__hero-img-desktop">
       <figcaption class="container_hero-info">
         Peace, nature, dream <br>
         <span>Find and book a great experience.</span>
@@ -33,8 +34,8 @@
 
         </button></li>
       <li>
-        <button class="btn" (click)="getFilterBySwenden()"
-        [class.btn-active]="activeFilter() === 'Swenden'"
+        <button class="btn" (click)="getFilterBySweden()"
+        [class.btn-active]="activeFilter() === 'Sweden'"
         >
           Sweden
 
@@ -62,7 +63,7 @@
        @for (property of propertyList(); track property.id) {
         <app-card-component [property]="property"></app-card-component>
     }
-    } @else if(activeFilter() === 'Swenden'){
+    } @else if(activeFilter() === 'Sweden'){
        @for (property of propertyList(); track property.id) {
         <app-card-component [property]="property"></app-card-component>
     }
