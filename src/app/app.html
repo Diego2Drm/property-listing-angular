@@ -9,17 +9,67 @@
     </figure>
 
     <ul class="container_btns">
-      <li><button class="btn btn-active">All Stays</button></li>
-      <li><button class="btn">Norway</button></li>
-      <li><button class="btn">Finland</button></li>
-      <li><button class="btn">Sweden</button></li>
-      <li><button class="btn">Switzerland</button></li>
+      <li>
+        <button class="btn btn-active" (click)="getPropertyList()"
+        [class.btn-active]="activeFilter() === 'All Stays'"
+        >
+          All Stays
+        </button>
+      </li>
+
+      <li>
+        <button class="btn" (click)="getFilterByNorway()"
+         [class.btn-active]="activeFilter() === 'Norway'"
+        >
+        Norway
+        </button>
+      </li>
+
+      <li>
+        <button class="btn" (click)="getFilterByFinland()"
+        [class.btn-active]="activeFilter() === 'Finland'"
+        >
+          Finland
+
+        </button></li>
+      <li>
+        <button class="btn" (click)="getFilterBySwenden()"
+        [class.btn-active]="activeFilter() === 'Swenden'"
+        >
+          Sweden
+
+        </button></li>
+      <li>
+        <button class="btn" (click)="getFilterBySwitzerland()"
+        [class.btn-active]="activeFilter() === 'Switzerland'"
+        >
+          Switzerland
+
+        </button></li>
     </ul>
   </section>
 
   <section class="container__card">
-    @for (property of propertyList(); track property.id) {
-    <app-card-component [property]="property"></app-card-component>
+    @if(activeFilter() === 'All Stays'){
+        @for (property of propertyList(); track property.id) {
+        <app-card-component [property]="property"></app-card-component>
     }
+    } @else if (activeFilter() === 'Norway') {
+        @for (property of propertyList(); track property.id) {
+        <app-card-component [property]="property"></app-card-component>
+    }
+    } @else if(activeFilter() === 'Finland'){
+       @for (property of propertyList(); track property.id) {
+        <app-card-component [property]="property"></app-card-component>
+    }
+    } @else if(activeFilter() === 'Swenden'){
+       @for (property of propertyList(); track property.id) {
+        <app-card-component [property]="property"></app-card-component>
+    }
+    } @else if(activeFilter() === 'Switzerland'){
+       @for (property of propertyList(); track property.id) {
+        <app-card-component [property]="property"></app-card-component>
+    }
+  }
   </section>
 </main>
