@@ -57,7 +57,7 @@
   cursor: pointer;
   transition: 800ms ease;
 
-  &:hover{
+  &:hover {
     background: $cta;
     opacity: .5;
   }
@@ -75,6 +75,16 @@
   justify-items: center;
   gap: 2rem;
   width: 80%;
+}
+
+.author-info {
+  margin-block: 2rem;
+  text-align: center;
+  color: #fff;
+
+  a {
+    color: #fff
+  }
 }
 
 @media (min-width: 768px) {
