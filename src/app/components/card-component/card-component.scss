@@ -24,7 +24,21 @@
 .card__content figure {
   img {
     width: 100%;
+    position: relative
   }
+}
+
+.card_content-superhost {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: .5rem 1rem;
+  border-radius: 1rem;
+  background: $background;
+  color: $text-primary;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
 }
 
 section {
@@ -114,6 +128,13 @@ section {
   .card__content {
     width: 30rem;
     height: 100%;
+  }
+
+  .card_content-superhost {
+    padding: 1rem 1.5rem;
+    font-size: 1.1rem;
+    top: 1rem;
+    left: 2rem;
   }
 }
 

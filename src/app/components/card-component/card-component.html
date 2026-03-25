@@ -1,6 +1,9 @@
 <article class="card__content">
   <figure>
     <img [src]="property()?.image" [alt]="property()?.title">
+    @if(property()?.superhost){
+    <span class="card_content-superhost">Superhost ⭐</span>
+    }
   </figure>
 
   <section>
@@ -24,7 +27,7 @@
           guests
         </span>
       </p>
-      
+
       <p class="card__content-info-location">
         <img src="/icons/map-pin.svg" alt="icon-location">
         {{property()?.location}}
